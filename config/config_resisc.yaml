@@ -1,0 +1,26 @@
+# general
+seed: 42
+workers: 4
+devices: "0"
+dataset_dir: ""
+
+# datasets options
+dataset: "RESISC45"
+image_size: 224
+class_num: 45
+concept_num: 176
+concept_embedding: ""
+
+# train options
+batch_size: 512
+start_epoch: 0
+epoch_num: 50
+
+# model options
+pre_save_dir: ""
+model_save_dir: ""
+reload: False
+
+# data transform
+mean: [0.48145466, 0.4578275, 0.40821073]
+std: [0.26862954, 0.26130258, 0.27577711]
